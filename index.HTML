@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Student Academic Planner</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <div class="app">
+        <aside class="sidebar">
+            <h2>StudyMate</h2>
+            <p>Smart Academic Planner</p>
+
+            <nav>
+                <a href="#dashboard">🏠 Dashboard</a>
+                <a href="#timetable">📅 Timetable</a>
+                <a href="#assignments">📝 Assignments</a>
+                <a href="#exams">📚 Examinations</a>
+            </nav>
+        </aside>
+
+        <main class="main-content" id="dashboard">
+            <header>
+                <div>
+                    <h1>Student Dashboard 👋</h1>
+                    <p>Plan your day and achieve your goals.</p>
+                </div>
+                <div id="todayDate"></div>
+            </header>
+
+            <section class="stats">
+                <div class="stat-card">
+                    <h3>Today's Classes</h3>
+                    <p>05</p>
+                </div>
+                <div class="stat-card">
+                    <h3>Assignments</h3>
+                    <p>03</p>
+                </div>
+                <div class="stat-card">
+                    <h3>Upcoming Exams</h3>
+                    <p>02</p>
+                </div>
+            </section>
+
+            <section class="content-grid">
+                <div class="panel" id="timetable">
+                    <h2>📅 Today's Timetable</h2>
+                    <p>09:00 AM - Mathematics</p>
+                    <p>10:00 AM - DBMS</p>
+                    <p>11:00 AM - Computer Networks</p>
+                    <p>01:00 PM - Java Programming</p>
+                </div>
+
+                <div class="panel" id="assignments">
+                    <h2>📝 My Assignments</h2>
+                    <ul id="taskList">
+                        <li>DBMS Assignment - Pending</li>
+                        <li>Java Record Work - Pending</li>
+                    </ul>
+                    <button id="addTaskBtn">+ Add Assignment</button>
+                </div>
+            </section>
+
+            <section class="panel" id="exams">
+                <h2>📚 Upcoming Examinations</h2>
+                <p>DBMS Internal Examination</p>
+                <p>Java Programming Examination</p>
+            </section>
+
+            <footer>
+                <p>Smart Student Academic Planner © 2026</p>
+            </footer>
+        </main>
+    </div>
+
+</body>
+</html>
